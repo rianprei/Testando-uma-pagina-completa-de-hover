@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-style: normal;
+    font-family: Montserrat, Arial, Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+}
+body:hover {
+    background-color: gray;
+    transition: 500ms;
+}
+body:not(:hover) {
+    transition: 500ms;
+}
+
+#fist-p {
+    color: red;
+    background-color: rgb(255, 198, 198);
+    font-weight: 400;
+    border-radius: 10px;
+}
+
+#fist-p:hover {
+    color: blue;
+    background-color: rgb(198, 198, 255);
+    transition: 500ms;
+    font-weight: 900;
+    font-style: italic;
+    border-color: darkblue;
+    border: darkblue;
+    border-radius: 10px;
+
+}
+
+#fist-p:not(:hover) {
+    transition: 500ms;
+}
+
+#fist-p:active {
+    background-color: rgb(25, 25, 100);
+    color: rgb(198, 198, 255);
+}
+
+#fist-div {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-style: groove;
+    border-color: brown;
+    padding: 40px;
+    height: 300px;
+    width: 500px;
+    background-color: rgb(255, 198, 198);
+    border-radius: 12px;
+    align-items: center;
+}
+
+#container:hover {
+    border-color: rgb(42, 42, 165);
+    border-style: solid;
+    background-color: rgb(198, 198, 255);
+    transition: 500ms;
+    height: 350px;
+    width: 550px;
+}
+
+#container:active {
+    border-color: black;
+    background-color: darkgray;
+    border-style: groove;
+    transition: 500ms;
+    height: 400px;
+    width: 600px;
+    color: black;
+}
+
+#container:not(:hover) {
+        transition: 500ms;
+}
+
+#fist-p > span {
+    display: none;
+}
+
+#fist-p:hover > span {
+    display: block;
+}
+
+#two-div > p {
+    display: none;
+}
+
+#two-div:active > p {
+    display: block;
+}
+
+#two-p {
+    color: black;
+    text-decoration: underline;
+}
+
+#spammer {
+    text-decoration: underline;
+
+}
+
+#spammer:hover {
+    color: darkred;
+    transition: 500ms;
+}
+
+#spammer:not(:hover){
+    transition: 500ms;
+}
+
+
+#fist-h1 {
+    color: red;
+}
+
+#fist-h1:hover {
+    border-radius: 12px;
+    background-color: darkblue;
+    color: blue;
+    font-weight: 900;
+    transition: 500ms;
+}
+
+#fist-h1:not(:hover) {
+    transition: 500ms;
+}
+
+#fist-h1:active {
+    background-color: pink;
+    color: blueviolet;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 500ms;
+}
+
+
+#fist-button{
+    background-color: chocolate;
+    color: brown;
+    border-radius: 12px;
+    border: brown;
+    border-style: solid ;
+    width: 75px;
+    height: 40px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#fist-button:hover {
+    background-color: rgb(30, 105, 210);
+    border: rgb(42, 42, 165);
+    border-style: solid;
+    color: rgb(42, 42, 165);
+    transition: 500ms;
+    padding: 12px;
+    width: 100px;
+    height: 55px;
+}
+
+#fist-button:not(:hover) {
+    transition: 500ms;
+}
+
+#fist-button:active {
+    border: rgb(35, 35, 255);
+    border-style: double;
+    color:    rgb(0, 0, 255);
+    background-color: rgb(21, 21, 85);
+}
